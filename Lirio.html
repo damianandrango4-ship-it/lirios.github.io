@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Bonita 🌸</title>
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(to top, #fdf6f9, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Georgia', serif;
+  text-align: center;
+}
+
+.container {
+  position: relative;
+}
+
+.seed {
+  width: 20px;
+  height: 20px;
+  background: #5c3d2e;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: growSeed 3s forwards;
+}
+
+.stem {
+  width: 6px;
+  height: 0;
+  background: green;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: growStem 3s 3s forwards;
+}
+
+.flower {
+  font-size: 0px;
+  position: absolute;
+  bottom: 140px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bloom 3s 6s forwards;
+}
+
+.bouquet {
+  font-size: 0px;
+  position: absolute;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: bouquetAppear 3s 9s forwards;
+}
+
+.message {
+  opacity: 0;
+  margin-top: 200px;
+  font-size: 20px;
+  color: #444;
+  animation: showText 3s 12s forwards;
+}
+
+@keyframes growSeed {
+  to { bottom: 10px; }
+}
+
+@keyframes growStem {
+  to { height: 120px; }
+}
+
+@keyframes bloom {
+  to { font-size: 60px; }
+}
+
+@keyframes bouquetAppear {
+  to { font-size: 70px; }
+}
+
+@keyframes showText {
+  to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <div class="seed"></div>
+  <div class="stem"></div>
+  <div class="flower">🌸</div>
+  <div class="bouquet">💐</div>
+  <div class="message">
+    Bonita...<br><br>
+    Hay cosas que florecen<br>
+    cuando alguien las inspira 🌸<br><br>
+    — De mi Para ti con todo mi yo jaja 🤍
+  </div>
+</div>
+</body>
+</html>
